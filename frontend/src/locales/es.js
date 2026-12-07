@@ -27,14 +27,14 @@ export default {
       { title: "Vehículo privado", text: "Solo su grupo. Sin otras recogidas por el camino." },
       { title: "Precio fijo", text: "Se muestra antes de pagar, GST incluido. Sin tarifas dinámicas." },
       { title: "Sillas infantiles gratis", text: "Sillas para bebé, sillas infantiles y elevadores bajo petición." },
-      { title: "Servicio 24 horas", text: "Todos los días del año. Las recogidas entre las 23:00 y las 5:59 añaden un recargo nocturno de 15 NZD." },
+      { title: "Servicio 24 horas", text: "Todos los días del año. Las recogidas entre las 23:00 y las 5:59 añaden un recargo nocturno de 10 a 20 NZD según el tamaño del vehículo." },
     ],
     faqTitle: "Preguntas frecuentes sobre el servicio de shuttle al aeropuerto",
     faqs: [
       { q: "¿Cuánto cuesta un shuttle al aeropuerto?", a: "El precio depende de su dirección y del número de pasajeros. Introduzca su viaje en la página de reservas para ver el precio fijo antes de pagar." },
       { q: "¿A qué aeropuerto dan servicio?", a: "Al aeropuerto de Auckland, tanto a la terminal nacional como a la internacional." },
       { q: "¿Cuántos pasajeros y maletas caben?", a: "Hasta 11 pasajeros por vehículo con equipaje. Hay remolques disponibles para objetos voluminosos y equipaje de grupo." },
-      { q: "¿Cuál es su política de cancelación?", a: "Si cancela con más de 24 horas de antelación a la recogida, el reembolso es completo." },
+      { q: "¿Cuál es su política de cancelación?", a: "Si cancela con más de 24 horas de antelación a la recogida, se reembolsa el importe, salvo la comisión de pago con tarjeta." },
     ],
   },
   pages: {
@@ -55,7 +55,7 @@ export default {
       areasTitle: "Tiempos de trayecto al aeropuerto de Auckland",
       faqsTitle: "Preguntas frecuentes sobre salidas",
       faqs: [
-        { q: "¿Pueden recogerme muy temprano por la mañana?", a: "Sí, a cualquier hora. Las recogidas entre las 23:00 y las 5:59 añaden un recargo nocturno de 15 NZD, que se muestra en el precio antes de pagar." },
+        { q: "¿Pueden recogerme muy temprano por la mañana?", a: "Sí, a cualquier hora. Las recogidas entre las 23:00 y las 5:59 añaden un recargo nocturno de 10 a 20 NZD según el tamaño del vehículo, que se muestra en el precio antes de pagar." },
         { q: "¿Dejan tanto en la terminal internacional como en la nacional?", a: "Sí. Elija la terminal en la página de reservas." },
         { q: "¿Qué pasa si no estoy listo cuando llega el conductor?", a: "El conductor espera hasta 15 minutos. Después puede marcharse y la reserva no se reembolsa, así que le rogamos que esté listo a la hora reservada." },
       ],

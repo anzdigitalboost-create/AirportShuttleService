@@ -27,14 +27,14 @@ export default {
       { title: "Véhicule privé", text: "Votre groupe uniquement. Aucune autre prise en charge en route." },
       { title: "Prix fixe", text: "Affiché avant le paiement, GST comprise. Pas de majoration aux heures de pointe." },
       { title: "Sièges enfants gratuits", text: "Sièges bébé, sièges enfants et rehausseurs sur demande." },
-      { title: "Service 24 h/24", text: "Tous les jours de l'année. Les prises en charge entre 23 h et 5 h 59 ajoutent un supplément de nuit de 15 NZD." },
+      { title: "Service 24 h/24", text: "Tous les jours de l'année. Les prises en charge entre 23 h et 5 h 59 ajoutent un supplément de nuit de 10 à 20 NZD selon la taille du véhicule." },
     ],
     faqTitle: "Questions fréquentes sur le service de navette aéroport",
     faqs: [
       { q: "Combien coûte une navette aéroport ?", a: "Le prix dépend de votre adresse et du nombre de passagers. Saisissez votre trajet sur la page de réservation pour voir le prix fixe avant de payer." },
       { q: "Quel aéroport desservez-vous ?", a: "L'aéroport d'Auckland, terminal intérieur et terminal international." },
       { q: "Combien de passagers et de bagages pouvez-vous prendre ?", a: "Jusqu'à 11 passagers par véhicule avec bagages. Des remorques sont disponibles pour les objets volumineux et les bagages de groupe." },
-      { q: "Quelle est votre politique d'annulation ?", a: "En annulant plus de 24 heures avant la prise en charge, vous êtes intégralement remboursé." },
+      { q: "Quelle est votre politique d'annulation ?", a: "En annulant plus de 24 heures avant la prise en charge, vous êtes remboursé, hors frais de paiement par carte." },
     ],
   },
   pages: {
@@ -55,7 +55,7 @@ export default {
       areasTitle: "Temps de trajet vers l'aéroport d'Auckland",
       faqsTitle: "Questions fréquentes sur les départs",
       faqs: [
-        { q: "Pouvez-vous venir me chercher très tôt le matin ?", a: "Oui, à toute heure. Les prises en charge entre 23 h et 5 h 59 ajoutent un supplément de nuit de 15 NZD, indiqué dans le prix avant le paiement." },
+        { q: "Pouvez-vous venir me chercher très tôt le matin ?", a: "Oui, à toute heure. Les prises en charge entre 23 h et 5 h 59 ajoutent un supplément de nuit de 10 à 20 NZD selon la taille du véhicule, indiqué dans le prix avant le paiement." },
         { q: "Déposez-vous au terminal international comme au terminal intérieur ?", a: "Oui. Choisissez le terminal sur la page de réservation." },
         { q: "Que se passe-t-il si je ne suis pas prêt à l'arrivée du chauffeur ?", a: "Le chauffeur attend jusqu'à 15 minutes. Passé ce délai, il peut repartir et la réservation n'est pas remboursée ; merci d'être prêt à l'heure réservée." },
       ],
