@@ -31,14 +31,14 @@ export default {
       { title: 'Private vehicle', text: 'Your group only. No other pickups on the way.' },
       { title: 'Fixed price', text: 'Shown before you pay, GST included. No surge pricing.' },
       { title: 'Free child seats', text: 'Infant, child and booster seats on request.' },
-      { title: '24-hour service', text: 'Every day of the year. Pickups from 11pm to 5:59am add a $15 night surcharge.' },
+      { title: '24-hour service', text: 'Every day of the year. Pickups from 11pm to 5:59am add a night surcharge of $10 to $20, depending on vehicle size.' },
     ],
     faqTitle: 'Airport Shuttle Service FAQs',
     faqs: [
       { q: 'How much is an airport shuttle?', a: 'The price depends on your address and passenger numbers. Enter your trip on the booking page to see the fixed price before you pay.' },
       { q: 'Which airport do you serve?', a: 'Auckland Airport, both the domestic and international terminals.' },
       { q: 'How many passengers and bags fit?', a: 'Up to 11 passengers per vehicle with luggage. Trailers are available for oversized items and group bags.' },
-      { q: 'What is your cancellation policy?', a: 'Cancel more than 24 hours before pickup for a full refund.' },
+      { q: 'What is your cancellation policy?', a: 'Cancel more than 24 hours before pickup for a refund, less the card processing fee.' },
     ],
   },
   pages: {
@@ -59,7 +59,7 @@ export default {
       areasTitle: 'Drive Times to Auckland Airport',
       faqsTitle: 'Departure FAQs',
       faqs: [
-        { q: 'Can you pick up very early in the morning?', a: 'Yes, at any hour. Pickups from 11pm to 5:59am add a $15 night surcharge, shown in the price before you pay.' },
+        { q: 'Can you pick up very early in the morning?', a: 'Yes, at any hour. Pickups from 11pm to 5:59am add a night surcharge of $10 to $20, depending on vehicle size, shown in the price before you pay.' },
         { q: 'Do you drop at both the international and the domestic terminal?', a: 'Yes. Choose the terminal on the booking page.' },
         { q: 'What if I am not ready when the driver arrives?', a: 'The driver waits up to 15 minutes. After that the driver may leave and the booking is not refunded, so please be ready at the booked time.' },
       ],
