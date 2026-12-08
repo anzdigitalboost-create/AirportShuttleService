@@ -1,9 +1,10 @@
+import pricing from './pricing/ja.js'
 // 日本語 — must mirror en.js exactly (keys, list lengths, {{placeholders}}).
 import shared from './shared/ja.js'
 
 export default {
   ...shared,
-  nav: { ...shared.nav, departures: '空港へ', arrivals: '空港から' },
+  nav: { ...shared.nav, pricing: pricing.nav, departures: '空港へ', arrivals: '空港から' },
   hero: {
     badge: "24時間、毎日運行",
     title1: "みんなを目的地へ届ける",
@@ -38,6 +39,7 @@ export default {
     ],
   },
   pages: {
+    pricing: pricing.page,
     departures: {
       eyebrow: '出発',
       title: 'シャトルで',
@@ -124,6 +126,7 @@ export default {
   },
   meta: {
     ...shared.meta,
+    pricing: pricing.meta,
     siteTitle: 'Airport Shuttle Service — オークランド空港へドアツードア',
     home: { desc: 'Airport Shuttle Service は、オークランド空港発着の貸切ドアツードア送迎を24時間年中無休でご提供します。フライト追跡、無料待機時間、固定料金。60秒でオンライン予約。' },
     departures: { title: 'オークランド空港へのシャトル — 貸切でお迎え', desc: 'オークランド内のどの住所からでもオークランド空港へ向かう貸切シャトル。お迎え時刻を選び、固定料金を確認し、ターミナルの入口でお降りいただけます。' },

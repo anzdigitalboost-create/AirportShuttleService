@@ -1,3 +1,4 @@
+import pricing from './pricing/en.js'
 // English — the source locale for airportshuttleservice.co.nz. Every other
 // file in this folder must keep the same shape (same keys, same list lengths,
 // same {{placeholders}}); `npm run check:locales` enforces it before each
@@ -7,7 +8,7 @@ import shared from './shared/en.js'
 
 export default {
   ...shared,
-  nav: { ...shared.nav, departures: 'To the Airport', arrivals: 'From the Airport' },
+  nav: { ...shared.nav, pricing: pricing.nav, departures: 'To the Airport', arrivals: 'From the Airport' },
   hero: {
     badge: "Running 24 hours, every day",
     title1: "The easy way to get ",
@@ -42,6 +43,7 @@ export default {
     ],
   },
   pages: {
+    pricing: pricing.page,
     departures: {
       eyebrow: 'Departures',
       title: 'Shuttle to',
@@ -128,6 +130,7 @@ export default {
   },
   meta: {
     ...shared.meta,
+    pricing: pricing.meta,
     siteTitle: 'Airport Shuttle Service — Auckland Airport, Door to Door',
     home: { desc: 'Airport Shuttle Service runs private door-to-door transfers to and from Auckland Airport, 24/7. Flight tracking, free waiting time and a fixed price. Book online in 60 seconds.' },
     departures: { title: 'Shuttle to Auckland Airport — Private Pickup', desc: 'Private shuttle to Auckland Airport from any Auckland address. Choose your pickup time, see a fixed price and be dropped at the terminal door.' },

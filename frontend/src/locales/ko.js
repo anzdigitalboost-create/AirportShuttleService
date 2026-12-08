@@ -1,9 +1,10 @@
+import pricing from './pricing/ko.js'
 // 한국어 — must mirror en.js exactly (keys, list lengths, {{placeholders}}).
 import shared from './shared/ko.js'
 
 export default {
   ...shared,
-  nav: { ...shared.nav, departures: '공항으로', arrivals: '공항에서' },
+  nav: { ...shared.nav, pricing: pricing.nav, departures: '공항으로', arrivals: '공항에서' },
   hero: {
     badge: "매일 24시간 운행",
     title1: "모두를 목적지까지 모시는 ",
@@ -38,6 +39,7 @@ export default {
     ],
   },
   pages: {
+    pricing: pricing.page,
     departures: {
       eyebrow: '출발',
       title: '셔틀로',
@@ -124,6 +126,7 @@ export default {
   },
   meta: {
     ...shared.meta,
+    pricing: pricing.meta,
     siteTitle: 'Airport Shuttle Service — 오클랜드 공항 도어 투 도어',
     home: { desc: 'Airport Shuttle Service는 오클랜드 공항을 오가는 전용 도어 투 도어 이동을 연중무휴 24시간 제공합니다. 항공편 추적, 무료 대기 시간, 고정 요금. 60초 만에 온라인 예약.' },
     departures: { title: '오클랜드 공항행 셔틀 — 전용 픽업', desc: '오클랜드 어느 주소에서나 오클랜드 공항까지 가는 전용 셔틀. 픽업 시간을 선택하고, 고정 요금을 확인하고, 터미널 문 앞에서 내리세요.' },

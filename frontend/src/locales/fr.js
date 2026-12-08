@@ -1,9 +1,10 @@
+import pricing from './pricing/fr.js'
 // Français — must mirror en.js exactly (keys, list lengths, {{placeholders}}).
 import shared from './shared/fr.js'
 
 export default {
   ...shared,
-  nav: { ...shared.nav, departures: "Vers l'aéroport", arrivals: "Depuis l'aéroport" },
+  nav: { ...shared.nav, pricing: pricing.nav, departures: "Vers l'aéroport", arrivals: "Depuis l'aéroport" },
   hero: {
     badge: "En service 24 heures sur 24, tous les jours",
     title1: "Le moyen simple d'emmener ",
@@ -38,6 +39,7 @@ export default {
     ],
   },
   pages: {
+    pricing: pricing.page,
     departures: {
       eyebrow: "Départs",
       title: "Navette vers",
@@ -124,6 +126,7 @@ export default {
   },
   meta: {
     ...shared.meta,
+    pricing: pricing.meta,
     siteTitle: "Airport Shuttle Service — Aéroport d'Auckland, de porte à porte",
     home: { desc: "Airport Shuttle Service assure des transferts privés de porte à porte depuis et vers l'aéroport d'Auckland, 24h/24 et 7j/7. Suivi des vols, temps d'attente gratuit et prix fixe. Réservez en ligne en 60 secondes." },
     departures: { title: "Navette vers l'aéroport d'Auckland — Prise en charge privée", desc: "Navette privée vers l'aéroport d'Auckland depuis toute adresse d'Auckland. Choisissez votre heure de prise en charge, voyez un prix fixe et soyez déposé devant la porte du terminal." },
