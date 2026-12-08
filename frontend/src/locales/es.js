@@ -1,9 +1,10 @@
+import pricing from './pricing/es.js'
 // Español — must mirror en.js exactly (keys, list lengths, {{placeholders}}).
 import shared from './shared/es.js'
 
 export default {
   ...shared,
-  nav: { ...shared.nav, departures: "Al aeropuerto", arrivals: "Desde el aeropuerto" },
+  nav: { ...shared.nav, pricing: pricing.nav, departures: "Al aeropuerto", arrivals: "Desde el aeropuerto" },
   hero: {
     badge: "En servicio las 24 horas, todos los días",
     title1: "La forma fácil de llevar ",
@@ -38,6 +39,7 @@ export default {
     ],
   },
   pages: {
+    pricing: pricing.page,
     departures: {
       eyebrow: "Salidas",
       title: "Shuttle al",
@@ -124,6 +126,7 @@ export default {
   },
   meta: {
     ...shared.meta,
+    pricing: pricing.meta,
     siteTitle: "Airport Shuttle Service — Aeropuerto de Auckland, puerta a puerta",
     home: { desc: "Airport Shuttle Service ofrece traslados privados puerta a puerta desde y hacia el aeropuerto de Auckland, 24/7. Seguimiento de vuelos, tiempo de espera gratuito y precio fijo. Reserve en línea en 60 segundos." },
     departures: { title: "Shuttle al aeropuerto de Auckland — Recogida privada", desc: "Shuttle privado al aeropuerto de Auckland desde cualquier dirección de Auckland. Elija su hora de recogida, vea un precio fijo y bájese en la puerta de la terminal." },

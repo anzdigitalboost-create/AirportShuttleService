@@ -1,9 +1,10 @@
+import pricing from './pricing/zh.js'
 // 简体中文 — must mirror en.js exactly (keys, list lengths, {{placeholders}}).
 import shared from './shared/zh.js'
 
 export default {
   ...shared,
-  nav: { ...shared.nav, departures: '前往机场', arrivals: '机场接机' },
+  nav: { ...shared.nav, pricing: pricing.nav, departures: '前往机场', arrivals: '机场接机' },
   hero: {
     badge: "每天 24 小时运营",
     title1: "轻松出行，把",
@@ -38,6 +39,7 @@ export default {
     ],
   },
   pages: {
+    pricing: pricing.page,
     departures: {
       eyebrow: '出发',
       title: '接驳车前往',
@@ -124,6 +126,7 @@ export default {
   },
   meta: {
     ...shared.meta,
+    pricing: pricing.meta,
     siteTitle: 'Airport Shuttle Service — 奥克兰机场门到门接送',
     home: { desc: 'Airport Shuttle Service 提供往返奥克兰机场的私人门到门接送，全天候服务。航班跟踪、免费等候时间、固定价格。60 秒在线预订。' },
     departures: { title: '前往奥克兰机场的接驳车 — 私人上门接送', desc: '从奥克兰任何地址前往奥克兰机场的私人接驳车。选择上车时间，查看固定价格，送到航站楼门口。' },

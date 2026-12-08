@@ -28,6 +28,18 @@ export const PAGES = [
       { type: 'faq', key: 'faqs' },
     ],
   },
+  // Reached from the footer, not the main menu (`footer: true`).
+  {
+    id: 'pricing',
+    path: '/pricing',
+    icon: 'BadgeDollarSign',
+    footer: true,
+    blocks: [
+      { type: 'features', key: 'factors', icons: ['MapPin', 'Luggage', 'PlaneLanding', 'Moon', 'Clock', 'Baby'] },
+      { type: 'steps', key: 'steps' },
+      { type: 'faq', key: 'faqs' },
+    ],
+  },
 ]
 
 export const NAV = [
