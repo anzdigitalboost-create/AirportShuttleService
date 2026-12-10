@@ -40,6 +40,7 @@ export default {
       { q: 'Which airport do you serve?', a: 'Auckland Airport, both the domestic and international terminals.' },
       { q: 'How many passengers and bags fit?', a: 'Up to 11 passengers per vehicle with luggage. Trailers are available for oversized items and group bags.' },
       { q: 'What is your cancellation policy?', a: 'Cancel more than 24 hours before pickup for a refund, less the card processing fee.' },
+      { q: "Can I book an airport shuttle for today or tomorrow?", a: "Online booking closes 24 hours before pickup. For a flight inside that window, call 022 355 2808 and we will see whether a driver is free. Have your flight number ready: it is required for airport trips." },
     ],
   },
   pages: {

@@ -36,6 +36,7 @@ export default {
       { q: "Quel aéroport desservez-vous ?", a: "L'aéroport d'Auckland, terminal intérieur et terminal international." },
       { q: "Combien de passagers et de bagages pouvez-vous prendre ?", a: "Jusqu'à 11 passagers par véhicule avec bagages. Des remorques sont disponibles pour les objets volumineux et les bagages de groupe." },
       { q: "Quelle est votre politique d'annulation ?", a: "En annulant plus de 24 heures avant la prise en charge, vous êtes remboursé, hors frais de paiement par carte." },
+      { q: "Puis-je réserver une navette aéroport pour aujourd’hui ou demain ?", a: "La réservation en ligne ferme 24 heures avant la prise en charge. Pour un vol dans ce délai, appelez le 022 355 2808 et nous verrons si un chauffeur est disponible. Ayez votre numéro de vol sous la main : il est obligatoire pour les trajets aéroport." },
     ],
   },
   pages: {

@@ -36,6 +36,7 @@ export default {
       { q: "¿A qué aeropuerto dan servicio?", a: "Al aeropuerto de Auckland, tanto a la terminal nacional como a la internacional." },
       { q: "¿Cuántos pasajeros y maletas caben?", a: "Hasta 11 pasajeros por vehículo con equipaje. Hay remolques disponibles para objetos voluminosos y equipaje de grupo." },
       { q: "¿Cuál es su política de cancelación?", a: "Si cancela con más de 24 horas de antelación a la recogida, se reembolsa el importe, salvo la comisión de pago con tarjeta." },
+      { q: "¿Puedo reservar un shuttle al aeropuerto para hoy o mañana?", a: "La reserva online se cierra 24 horas antes de la recogida. Para un vuelo dentro de ese plazo, llame al 022 355 2808 y veremos si hay un conductor libre. Tenga a mano su número de vuelo: es obligatorio para los trayectos al aeropuerto." },
     ],
   },
   pages: {
