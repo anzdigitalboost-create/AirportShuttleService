@@ -34,6 +34,14 @@ export default {
       { title: 'Free child seats', text: 'Infant, child and booster seats on request.' },
       { title: '24-hour service', text: 'Every day of the year. Pickups from 11pm to 5:59am add a night surcharge of $10 to $20, depending on vehicle size.' },
     ],
+    d2dEyebrow: "Door to door",
+    d2dTitle: "A Door-to-Door Airport Shuttle",
+    d2dText: "Door to door means one vehicle between your address and the terminal, with nothing in between.",
+    d2d: [
+      { title: "Picked up at your address", text: "Your home, hotel or office in Auckland. No walking to a bus stop with your bags." },
+      { title: "No other pickups", text: "The vehicle is booked for your group, so the route goes straight to the airport." },
+      { title: "Back to your own door", text: "After you land, your driver meets you in arrivals and takes you to the address you booked." },
+    ],
     faqTitle: 'Airport Shuttle Service FAQs',
     faqs: [
       { q: 'How much is an airport shuttle?', a: 'The price depends on your address and passenger numbers. Enter your trip on the booking page to see the fixed price before you pay.' },
@@ -41,6 +49,7 @@ export default {
       { q: 'How many passengers and bags fit?', a: 'Up to 11 passengers per vehicle with luggage. Trailers are available for oversized items and group bags.' },
       { q: 'What is your cancellation policy?', a: 'Cancel more than 24 hours before pickup for a refund, less the card processing fee.' },
       { q: "Can I book an airport shuttle for today or tomorrow?", a: "Online booking closes 24 hours before pickup. For a flight inside that window, call 022 355 2808 and we will see whether a driver is free. Have your flight number ready: it is required for airport trips." },
+      { q: "Is this a door-to-door airport shuttle?", a: "Yes. We pick you up at the address you enter and drive straight to Auckland Airport, or from the terminal to your door. It is a private vehicle, so there are no other passengers and no extra stops." },
     ],
   },
   pages: {
@@ -50,6 +59,13 @@ export default {
       title: 'Shuttle to',
       accent: 'Auckland Airport',
       lead: 'We collect you from home, your hotel or the office and take you to the terminal door. You pick the time; the price is fixed.',
+      doorEyebrow: "Door to door",
+      doorTitle: "From Your Door to the Departures Door",
+      door: [
+        { title: "Your address, not a stop", text: "Enter your street address when you book. The driver comes to that address at the time you chose." },
+        { title: "Bags loaded once", text: "Your luggage goes in at home and comes out at the terminal. Nothing to carry in between." },
+        { title: "The time you pick", text: "There are no other passengers to collect, so you leave at the time you booked and drive direct." },
+      ],
       timelineEyebrow: 'Planning your pickup',
       timelineTitle: 'How to Time an Airport Departure',
       timeline: [
@@ -65,6 +81,8 @@ export default {
         { q: 'Can you pick up very early in the morning?', a: 'Yes, at any hour. Pickups from 11pm to 5:59am add a night surcharge of $10 to $20, depending on vehicle size, shown in the price before you pay.' },
         { q: 'Do you drop at both the international and the domestic terminal?', a: 'Yes. Choose the terminal on the booking page.' },
         { q: 'What if I am not ready when the driver arrives?', a: 'The driver waits up to 15 minutes. After that the driver may leave and the booking is not refunded, so please be ready at the booked time.' },
+        { q: "Do you pick up from my home address?", a: "Yes. We pick up from houses, apartments, hotels and workplaces anywhere in Auckland. Enter the address on the booking page." },
+        { q: "Do I have to share the shuttle with other passengers?", a: "No. The vehicle is for your group only, so there are no detours to other addresses." },
       ],
       ctaTitle: 'Price Your Shuttle to the Airport',
     },
@@ -73,6 +91,13 @@ export default {
       title: 'Shuttle from',
       accent: 'Auckland Airport',
       lead: 'Your driver is in the arrivals area when you land, whatever time the flight actually arrives, and takes you straight to your address.',
+      doorEyebrow: "Door to door",
+      doorTitle: "From the Terminal to Your Front Door",
+      door: [
+        { title: "Any Auckland address", text: "A house, an apartment building, a hotel or an office. Enter it when you book." },
+        { title: "One vehicle all the way", text: "No bus to the city and then a taxi. The same driver takes you from the terminal to your door." },
+        { title: "Your group only", text: "Nobody else is dropped off first, so the drive is as short as the traffic allows." },
+      ],
       howEyebrow: 'After you land',
       howTitle: 'How an Arrival Pickup Works',
       how: [
@@ -91,6 +116,8 @@ export default {
         { q: 'What happens if my flight is delayed?', a: 'We follow the flight and adjust the pickup at no extra charge.' },
         { q: 'Can you take us to a hotel or a cruise ship?', a: 'Yes. We drive to any Auckland address, including city hotels and the cruise terminals at Queens Wharf and Princes Wharf.' },
         { q: 'We have a lot of luggage. Is that a problem?', a: 'No. Enter your bag numbers when you book. For very large loads we add a luggage trailer.' },
+        { q: "Is the shuttle from Auckland Airport door to door?", a: "Yes. Your driver meets you in the arrivals area and drives you to the address you booked, with no other drop-offs on the way." },
+        { q: "Can you take us home late at night?", a: "Yes, at any hour. Pickups from 11pm to 5:59am add a night surcharge of $10 to $20, depending on vehicle size, shown in the price before you pay." },
       ],
       ctaTitle: 'Price Your Shuttle from the Airport',
     },

@@ -30,6 +30,14 @@ export default {
       { title: "Sillas infantiles gratis", text: "Sillas para bebé, sillas infantiles y elevadores bajo petición." },
       { title: "Servicio 24 horas", text: "Todos los días del año. Las recogidas entre las 23:00 y las 5:59 añaden un recargo nocturno de 10 a 20 NZD según el tamaño del vehículo." },
     ],
+    d2dEyebrow: "Puerta a puerta",
+    d2dTitle: "Un traslado al aeropuerto puerta a puerta",
+    d2dText: "Puerta a puerta significa un solo vehículo entre su dirección y la terminal, sin nada en medio.",
+    d2d: [
+      { title: "Recogida en su dirección", text: "Su casa, hotel u oficina en Auckland. Sin caminar hasta una parada de autobús con las maletas." },
+      { title: "Sin otras recogidas", text: "El vehículo se reserva para su grupo, así que la ruta va directa al aeropuerto." },
+      { title: "De vuelta hasta su puerta", text: "Al aterrizar, su conductor le espera en llegadas y le lleva a la dirección que reservó." },
+    ],
     faqTitle: "Preguntas frecuentes sobre el servicio de shuttle al aeropuerto",
     faqs: [
       { q: "¿Cuánto cuesta un shuttle al aeropuerto?", a: "El precio depende de su dirección y del número de pasajeros. Introduzca su viaje en la página de reservas para ver el precio fijo antes de pagar." },
@@ -37,6 +45,7 @@ export default {
       { q: "¿Cuántos pasajeros y maletas caben?", a: "Hasta 11 pasajeros por vehículo con equipaje. Hay remolques disponibles para objetos voluminosos y equipaje de grupo." },
       { q: "¿Cuál es su política de cancelación?", a: "Si cancela con más de 24 horas de antelación a la recogida, se reembolsa el importe, salvo la comisión de pago con tarjeta." },
       { q: "¿Puedo reservar un shuttle al aeropuerto para hoy o mañana?", a: "La reserva online se cierra 24 horas antes de la recogida. Para un vuelo dentro de ese plazo, llame al 022 355 2808 y veremos si hay un conductor libre. Tenga a mano su número de vuelo: es obligatorio para los trayectos al aeropuerto." },
+      { q: "¿Es un traslado al aeropuerto puerta a puerta?", a: "Sí. Le recogemos en la dirección que indique y vamos directamente al aeropuerto de Auckland, o desde la terminal hasta su puerta. Es un vehículo privado, sin otros pasajeros ni paradas adicionales." },
     ],
   },
   pages: {
@@ -46,6 +55,13 @@ export default {
       title: "Shuttle al",
       accent: "aeropuerto de Auckland",
       lead: "Le recogemos en casa, en su hotel o en la oficina y le llevamos hasta la puerta de la terminal. Usted elige la hora; el precio es fijo.",
+      doorEyebrow: "Puerta a puerta",
+      doorTitle: "De su puerta a la puerta de salidas",
+      door: [
+        { title: "Su dirección, no una parada", text: "Indique su dirección al reservar. El conductor llega a esa dirección a la hora que eligió." },
+        { title: "El equipaje se carga una vez", text: "Las maletas suben en casa y bajan en la terminal. No hay que cargarlas por el camino." },
+        { title: "La hora que usted elija", text: "No hay otros pasajeros que recoger, así que sale a la hora reservada y va directo." },
+      ],
       timelineEyebrow: "Planifique su recogida",
       timelineTitle: "Cómo calcular la hora de salida hacia el aeropuerto",
       timeline: [
@@ -61,6 +77,8 @@ export default {
         { q: "¿Pueden recogerme muy temprano por la mañana?", a: "Sí, a cualquier hora. Las recogidas entre las 23:00 y las 5:59 añaden un recargo nocturno de 10 a 20 NZD según el tamaño del vehículo, que se muestra en el precio antes de pagar." },
         { q: "¿Dejan tanto en la terminal internacional como en la nacional?", a: "Sí. Elija la terminal en la página de reservas." },
         { q: "¿Qué pasa si no estoy listo cuando llega el conductor?", a: "El conductor espera hasta 15 minutos. Después puede marcharse y la reserva no se reembolsa, así que le rogamos que esté listo a la hora reservada." },
+        { q: "¿Me recogen en mi domicilio?", a: "Sí. Recogemos en casas, apartamentos, hoteles y lugares de trabajo de todo Auckland. Indique la dirección en la página de reservas." },
+        { q: "¿Tengo que compartir el vehículo con otros pasajeros?", a: "No. El vehículo es solo para su grupo, así que no hay desvíos a otras direcciones." },
       ],
       ctaTitle: "Consulte el precio de su shuttle al aeropuerto",
     },
@@ -69,6 +87,13 @@ export default {
       title: "Shuttle desde el",
       accent: "aeropuerto de Auckland",
       lead: "Su conductor está en la zona de llegadas cuando usted aterriza, sea cual sea la hora real de llegada del vuelo, y le lleva directamente a su dirección.",
+      doorEyebrow: "Puerta a puerta",
+      doorTitle: "De la terminal a la puerta de su casa",
+      door: [
+        { title: "Cualquier dirección de Auckland", text: "Una casa, un edificio de apartamentos, un hotel o una oficina. Indíquela al reservar." },
+        { title: "Un solo vehículo todo el trayecto", text: "Sin autobús al centro y luego un taxi. El mismo conductor le lleva de la terminal a su puerta." },
+        { title: "Solo su grupo", text: "No se deja antes a nadie más, así que el trayecto dura lo que permita el tráfico." },
+      ],
       howEyebrow: "Después de aterrizar",
       howTitle: "Cómo funciona una recogida en llegadas",
       how: [
@@ -87,6 +112,8 @@ export default {
         { q: "¿Qué ocurre si mi vuelo se retrasa?", a: "Seguimos el vuelo y ajustamos la recogida sin coste adicional." },
         { q: "¿Pueden llevarnos a un hotel o a un crucero?", a: "Sí. Vamos a cualquier dirección de Auckland, incluidos los hoteles del centro y las terminales de cruceros de Queens Wharf y Princes Wharf." },
         { q: "Llevamos mucho equipaje. ¿Es un problema?", a: "No. Indique el número de maletas al reservar. Para cargas muy grandes añadimos un remolque de equipaje." },
+        { q: "¿El traslado desde el aeropuerto de Auckland es puerta a puerta?", a: "Sí. Su conductor le espera en la zona de llegadas y le lleva a la dirección que reservó, sin dejar a otros pasajeros por el camino." },
+        { q: "¿Pueden llevarnos a casa a altas horas de la noche?", a: "Sí, a cualquier hora. Las recogidas entre las 23:00 y las 5:59 añaden un recargo nocturno de 10 a 20 NZD según el tamaño del vehículo, que se muestra en el precio antes de pagar." },
       ],
       ctaTitle: "Consulte el precio de su shuttle desde el aeropuerto",
     },

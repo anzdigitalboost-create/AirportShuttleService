@@ -13,6 +13,7 @@ export const PAGES = [
     path: '/to-auckland-airport',
     icon: 'PlaneTakeoff',
     blocks: [
+      { type: 'features', key: 'door', icons: ['DoorOpen', 'Luggage', 'Clock'] },
       { type: 'steps', key: 'timeline' },
       { type: 'areas', key: 'areas' },
       { type: 'faq', key: 'faqs' },
@@ -23,6 +24,7 @@ export const PAGES = [
     path: '/from-auckland-airport',
     icon: 'PlaneLanding',
     blocks: [
+      { type: 'features', key: 'door', icons: ['MapPin', 'Car', 'Users'] },
       { type: 'features', key: 'how', icons: ['Radar', 'UserCheck', 'Home'] },
       { type: 'checks', key: 'terminals', icons: ['Globe', 'MapPinned'] },
       { type: 'faq', key: 'faqs' },
