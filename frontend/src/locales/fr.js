@@ -30,6 +30,14 @@ export default {
       { title: "Sièges enfants gratuits", text: "Sièges bébé, sièges enfants et rehausseurs sur demande." },
       { title: "Service 24 h/24", text: "Tous les jours de l'année. Les prises en charge entre 23 h et 5 h 59 ajoutent un supplément de nuit de 10 à 20 NZD selon la taille du véhicule." },
     ],
+    d2dEyebrow: "De porte à porte",
+    d2dTitle: "Une navette aéroport de porte à porte",
+    d2dText: "De porte à porte, cela veut dire un seul véhicule entre votre adresse et le terminal, sans rien entre les deux.",
+    d2d: [
+      { title: "Prise en charge à votre adresse", text: "Votre domicile, votre hôtel ou votre bureau à Auckland. Pas de marche jusqu'à un arrêt de bus avec vos bagages." },
+      { title: "Aucune autre prise en charge", text: "Le véhicule est réservé pour votre groupe : le trajet va donc directement à l'aéroport." },
+      { title: "Retour jusqu'à votre porte", text: "Après l'atterrissage, votre chauffeur vous attend aux arrivées et vous conduit à l'adresse réservée." },
+    ],
     faqTitle: "Questions fréquentes sur le service de navette aéroport",
     faqs: [
       { q: "Combien coûte une navette aéroport ?", a: "Le prix dépend de votre adresse et du nombre de passagers. Saisissez votre trajet sur la page de réservation pour voir le prix fixe avant de payer." },
@@ -37,6 +45,7 @@ export default {
       { q: "Combien de passagers et de bagages pouvez-vous prendre ?", a: "Jusqu'à 11 passagers par véhicule avec bagages. Des remorques sont disponibles pour les objets volumineux et les bagages de groupe." },
       { q: "Quelle est votre politique d'annulation ?", a: "En annulant plus de 24 heures avant la prise en charge, vous êtes remboursé, hors frais de paiement par carte." },
       { q: "Puis-je réserver une navette aéroport pour aujourd’hui ou demain ?", a: "La réservation en ligne ferme 24 heures avant la prise en charge. Pour un vol dans ce délai, appelez le 022 355 2808 et nous verrons si un chauffeur est disponible. Ayez votre numéro de vol sous la main : il est obligatoire pour les trajets aéroport." },
+      { q: "Est-ce une navette aéroport de porte à porte ?", a: "Oui. Nous venons vous chercher à l'adresse indiquée et roulons directement jusqu'à l'aéroport d'Auckland, ou du terminal jusqu'à votre porte. C'est un véhicule privé, sans autres passagers ni arrêts supplémentaires." },
     ],
   },
   pages: {
@@ -46,6 +55,13 @@ export default {
       title: "Navette vers",
       accent: "l'aéroport d'Auckland",
       lead: "Nous venons vous chercher chez vous, à votre hôtel ou au bureau et vous conduisons jusqu'à la porte du terminal. Vous choisissez l'heure ; le prix est fixe.",
+      doorEyebrow: "De porte à porte",
+      doorTitle: "De votre porte à la porte des départs",
+      door: [
+        { title: "Votre adresse, pas un arrêt", text: "Indiquez votre adresse lors de la réservation. Le chauffeur s'y présente à l'heure que vous avez choisie." },
+        { title: "Les bagages chargés une seule fois", text: "Vos bagages montent à la maison et descendent au terminal. Rien à porter entre les deux." },
+        { title: "L'heure que vous choisissez", text: "Il n'y a pas d'autres passagers à prendre : vous partez à l'heure réservée et le trajet est direct." },
+      ],
       timelineEyebrow: "Planifier votre prise en charge",
       timelineTitle: "Comment calculer l'heure de départ vers l'aéroport",
       timeline: [
@@ -61,6 +77,8 @@ export default {
         { q: "Pouvez-vous venir me chercher très tôt le matin ?", a: "Oui, à toute heure. Les prises en charge entre 23 h et 5 h 59 ajoutent un supplément de nuit de 10 à 20 NZD selon la taille du véhicule, indiqué dans le prix avant le paiement." },
         { q: "Déposez-vous au terminal international comme au terminal intérieur ?", a: "Oui. Choisissez le terminal sur la page de réservation." },
         { q: "Que se passe-t-il si je ne suis pas prêt à l'arrivée du chauffeur ?", a: "Le chauffeur attend jusqu'à 15 minutes. Passé ce délai, il peut repartir et la réservation n'est pas remboursée ; merci d'être prêt à l'heure réservée." },
+        { q: "Venez-vous me chercher à mon domicile ?", a: "Oui. Nous venons chercher nos clients dans les maisons, appartements, hôtels et lieux de travail partout à Auckland. Indiquez l'adresse sur la page de réservation." },
+        { q: "Dois-je partager la navette avec d'autres passagers ?", a: "Non. Le véhicule est réservé à votre groupe, il n'y a donc aucun détour vers d'autres adresses." },
       ],
       ctaTitle: "Obtenez le prix de votre navette vers l'aéroport",
     },
@@ -69,6 +87,13 @@ export default {
       title: "Navette depuis",
       accent: "l'aéroport d'Auckland",
       lead: "Votre chauffeur est dans la zone des arrivées quand vous atterrissez, quelle que soit l'heure réelle d'arrivée du vol, et vous conduit directement à votre adresse.",
+      doorEyebrow: "De porte à porte",
+      doorTitle: "Du terminal à votre porte",
+      door: [
+        { title: "N'importe quelle adresse à Auckland", text: "Une maison, un immeuble, un hôtel ou un bureau. Indiquez-la lors de la réservation." },
+        { title: "Un seul véhicule du début à la fin", text: "Pas de bus vers le centre puis de taxi. Le même chauffeur vous conduit du terminal à votre porte." },
+        { title: "Votre groupe uniquement", text: "Personne d'autre n'est déposé avant vous : la durée du trajet ne dépend que de la circulation." },
+      ],
       howEyebrow: "Après l'atterrissage",
       howTitle: "Comment se passe une prise en charge à l'arrivée",
       how: [
@@ -87,6 +112,8 @@ export default {
         { q: "Que se passe-t-il si mon vol est retardé ?", a: "Nous suivons le vol et ajustons la prise en charge sans frais supplémentaires." },
         { q: "Pouvez-vous nous conduire à un hôtel ou à un bateau de croisière ?", a: "Oui. Nous desservons toute adresse d'Auckland, y compris les hôtels du centre et les terminaux de croisière de Queens Wharf et de Princes Wharf." },
         { q: "Nous avons beaucoup de bagages. Est-ce un problème ?", a: "Non. Indiquez le nombre de bagages lors de la réservation. Pour les très gros volumes, nous ajoutons une remorque à bagages." },
+        { q: "La navette depuis l'aéroport d'Auckland est-elle de porte à porte ?", a: "Oui. Votre chauffeur vous attend dans la zone des arrivées et vous conduit à l'adresse réservée, sans déposer d'autres passagers en route." },
+        { q: "Pouvez-vous nous ramener à la maison tard le soir ?", a: "Oui, à toute heure. Les prises en charge entre 23 h et 5 h 59 ajoutent un supplément de nuit de 10 à 20 NZD selon la taille du véhicule, indiqué dans le prix avant le paiement." },
       ],
       ctaTitle: "Obtenez le prix de votre navette depuis l'aéroport",
     },

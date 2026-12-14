@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { motion } from 'framer-motion'
-import { ArrowRight, PlaneTakeoff, PlaneLanding, Plane, Radar, Hourglass, Lock, BadgeCheck, Baby, Clock, Shield, Check, MapPin } from 'lucide-react'
+import { ArrowRight, PlaneTakeoff, PlaneLanding, Plane, Radar, Hourglass, Lock, BadgeCheck, Baby, Clock, Shield, Check, MapPin, DoorOpen, Route, Home as HomeIcon } from 'lucide-react'
 import GoogleReviews from '../GoogleReviews'
 import PageMeta from '../PageMeta'
 import { fadeUp, SectionHeading, FeatureGrid, Faq, CtaBand, HeroActions, withIcons } from '../Sections'
@@ -10,6 +10,7 @@ import { AREAS } from '../../data/site'
 // Icons and links pair with the translated items in locales/*.js by position.
 const DIR_ICONS = [PlaneTakeoff, PlaneLanding]
 const DIR_PATHS = ['/to-auckland-airport', '/from-auckland-airport']
+const D2D_ICONS = [DoorOpen, Route, HomeIcon]
 const INC_ICONS = [Radar, Hourglass, Lock, BadgeCheck, Baby, Clock]
 
 export default function Home() {
@@ -89,8 +90,16 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── INCLUDED ────────────────────────────────────────── */}
+      {/* ── DOOR TO DOOR ────────────────────────────────────── */}
       <section className="section-padding">
+        <div className="container-max">
+          <SectionHeading eyebrow={t('home.d2dEyebrow')} title={t('home.d2dTitle')}>{t('home.d2dText')}</SectionHeading>
+          <FeatureGrid items={withIcons(t('home.d2d'), D2D_ICONS)} cols={3} />
+        </div>
+      </section>
+
+      {/* ── INCLUDED ────────────────────────────────────────── */}
+      <section className="section-padding band-alt">
         <div className="container-max">
           <SectionHeading eyebrow={t('home.incEyebrow')} title={t('home.incTitle')} />
           <FeatureGrid items={withIcons(t('home.inc'), INC_ICONS)} cols={3} />
@@ -101,7 +110,7 @@ export default function Home() {
       <GoogleReviews />
 
       {/* ── FAQ ─────────────────────────────────────────────── */}
-      <section className="section-padding band-alt">
+      <section className="section-padding">
         <div className="container-max">
           <SectionHeading eyebrow={t('common.questions')} title={t('home.faqTitle')} />
           <Faq items={t('home.faqs')} />
