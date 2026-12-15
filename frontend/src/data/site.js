@@ -5,7 +5,9 @@
 // To add a page: add it to PAGES, add `pages.<id>` and `meta.<id>` to all six
 // locale files, and add its `nav.<key>` label if it belongs in the menu.
 // To add an area: add it to AREAS and add `areas.<slug>.name` to all six
-// locale files — the page copy is templated from `area.*`.
+// locale files — the page copy is templated from `area.*`. An area may also
+// carry its own metaTitle, metaDesc, local section and extra faqs there (see
+// north-shore); all six locale files must then have them.
 // Icons are lucide-react names, paired with list items by position.
 export const PAGES = [
   {
@@ -57,7 +59,7 @@ export const NAV = [
 // what people type into the booking page's address box.
 export const AREAS = {
   'auckland-cbd': { driveTime: '25–35', suburbs: ['Auckland Central', 'Viaduct Harbour', 'Britomart', 'Wynyard Quarter', 'Parnell', 'Newmarket', 'Ponsonby', 'Grey Lynn', 'Mt Eden', 'Epsom'] },
-  'north-shore': { driveTime: '35–50', suburbs: ['Takapuna', 'Milford', 'Devonport', 'Albany', 'Browns Bay', 'Mairangi Bay', 'Glenfield', 'Birkenhead', 'Northcote', 'Torbay'] },
+  'north-shore': { driveTime: '35–50', suburbs: ['Takapuna', 'Milford', 'Devonport', 'Albany', 'Browns Bay', 'Mairangi Bay', 'Glenfield', 'Birkenhead', 'Northcote', 'Torbay', 'Long Bay', 'Murrays Bay', 'Castor Bay', 'Forrest Hill', 'Sunnynook', 'Beach Haven', 'Bayswater', 'Belmont', 'Greenhithe', 'Unsworth Heights'] },
   'west-auckland': { driveTime: '30–40', suburbs: ['Henderson', 'New Lynn', 'Te Atatu', 'Massey', 'Titirangi', 'Glen Eden', 'Avondale', 'Hobsonville', 'West Harbour', 'Kumeu'] },
   'south-auckland': { driveTime: '10–25', suburbs: ['Manukau', 'Papatoetoe', 'Mangere', 'Manurewa', 'Papakura', 'Takanini', 'Flat Bush', 'Karaka', 'Drury', 'Pukekohe'] },
   'east-auckland': { driveTime: '25–40', suburbs: ['Howick', 'Botany', 'Pakuranga', 'Half Moon Bay', 'Bucklands Beach', 'East Tamaki', 'Beachlands', 'St Heliers', 'Mission Bay', 'Glen Innes'] },

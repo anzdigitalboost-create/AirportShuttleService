@@ -147,7 +147,25 @@ export default {
   },
   areas: {
     'auckland-cbd': { name: '奥克兰市中心' },
-    'north-shore': { name: '北岸' },
+    // North Shore has its own title, description, local section and extra
+    // FAQs on top of the shared area template (see AreaLanding.jsx).
+    'north-shore': {
+      name: '北岸',
+      metaTitle: "North Shore（北岸）机场接送，门到门",
+      metaDesc: "往返 North Shore（北岸）与奥克兰机场的门到门机场接送。可在 Takapuna、Albany、Devonport 和 Browns Bay 上门接。固定价格，在线预订。",
+      localEyebrow: "本地路况",
+      localTitle: "从北岸去机场怎么走",
+      local: [
+        { title: "经过 Harbour Bridge", text: "北岸的大多数行程会经过 Harbour Bridge（海港大桥），再走高速公路到机场。工作日早上进城方向最堵。" },
+        { title: "从 Albany 和北岸北部出发", text: "从 Albany、Greenhithe 及附近区域出发，走 Upper Harbour 高速公路通常更快。司机会根据当天路况选择路线。" },
+        { title: "为高峰时段留出时间", text: "非高峰车程为 {{time}}。工作日早晚高峰可能要长得多，拿不准时请预订更早的上车时间。" },
+      ],
+      faqs: [
+        { q: "Devonport 和 East Coast Bays 可以上门接吗？", a: "可以。北岸所有区域都可以上门接，从 Devonport、Takapuna 一直到 Browns Bay、Torbay 和 Long Bay。" },
+        { q: "早上的航班，从北岸应该提前多久出发？", a: "从需要到达机场的时间往前推，加上 {{time}} 的非高峰车程，再为工作日早上的大桥拥堵多留一些时间。拿不准时请选更早的上车时间。" },
+        { q: "落地后可以送我们回北岸的家吗？", a: "可以。司机在到达区域与您会合，把您送到北岸的地址。国内航班到达后免费等候 30 分钟，国际航班到达后免费等候 60 分钟。" },
+      ],
+    },
     'west-auckland': { name: '西奥克兰' },
     'south-auckland': { name: '南奥克兰' },
     'east-auckland': { name: '东奥克兰' },

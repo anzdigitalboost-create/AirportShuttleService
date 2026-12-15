@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { MapPin, Clock, ArrowRight, Check } from 'lucide-react'
+import { MapPin, Clock, ArrowRight, Check, Route } from 'lucide-react'
 import PageMeta from '../PageMeta'
 import { PageHero, SectionHeading, FeatureGrid, Faq, CtaBand } from '../Sections'
 import { AREAS } from '../../data/site'
@@ -9,10 +9,13 @@ import { AREAS } from '../../data/site'
  * Area landing page. All copy is templated from `area.*` in the locales with
  * the area's translated name, its drive time and its suburb list, so adding
  * an area needs only an entry in data/site.js plus its name in each locale.
+ * An area can add its own title, description, a local section and extra FAQs
+ * under `areas.<slug>` (north-shore does).
  */
 export default function AreaLanding({ area }) {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   const a = AREAS[area]
+  const own = (key) => i18n.exists(`areas.${area}.${key}`)
   const name = t(`areas.${area}.name`)
   const time = t('common.minutes', { range: a.driveTime })
   const vars = { name, time, suburbs: a.suburbs.slice(0, 4).join(', ') }
@@ -20,7 +23,10 @@ export default function AreaLanding({ area }) {
 
   return (
     <div>
-      <PageMeta title={t('area.metaTitle', vars)} description={t('area.metaDesc', vars)} />
+      <PageMeta
+        title={own('metaTitle') ? t(`areas.${area}.metaTitle`, vars) : t('area.metaTitle', vars)}
+        description={own('metaDesc') ? t(`areas.${area}.metaDesc`, vars) : t('area.metaDesc', vars)}
+      />
 
       <PageHero eyebrow={t('area.eyebrow', vars)} icon={Clock} title={t('area.title', vars)} accent={t('area.accent', vars)}>
         {t('area.lead', vars)}
@@ -33,7 +39,16 @@ export default function AreaLanding({ area }) {
         </div>
       </section>
 
-      <section className="section-padding band-alt">
+      {own('local') && (
+        <section className="section-padding band-alt">
+          <div className="container-max">
+            <SectionHeading eyebrow={t(`areas.${area}.localEyebrow`)} title={t(`areas.${area}.localTitle`)} />
+            <FeatureGrid items={t(`areas.${area}.local`, vars).map((p) => ({ ...p, icon: Route }))} cols={3} />
+          </div>
+        </section>
+      )}
+
+      <section className={`section-padding ${own('local') ? '' : 'band-alt'}`}>
         <div className="container-max max-w-4xl">
           <SectionHeading eyebrow={t('area.suburbsEyebrow')} title={t('area.suburbsTitle', vars)}>
             {t('area.suburbsText')}
@@ -47,14 +62,14 @@ export default function AreaLanding({ area }) {
         </div>
       </section>
 
-      <section className="section-padding">
+      <section className={`section-padding ${own('local') ? 'band-alt' : ''}`}>
         <div className="container-max">
           <SectionHeading eyebrow={t('common.questions')} title={t('area.faqTitle', vars)} />
-          <Faq items={t('area.faqs', vars)} />
+          <Faq items={[...t('area.faqs', vars), ...(own('faqs') ? t(`areas.${area}.faqs`, vars) : [])]} />
         </div>
       </section>
 
-      <section className="section-padding band-alt">
+      <section className={`section-padding ${own('local') ? '' : 'band-alt'}`}>
         <div className="container-max">
           <SectionHeading eyebrow={t('area.otherEyebrow')} title={t('area.otherTitle')} />
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-5xl mx-auto">

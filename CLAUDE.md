@@ -42,6 +42,9 @@ are this site's own.
   `NAV`, `AREAS`, `REDIRECTS`. Routes, the menu, the footer, the prerender
   snapshots and the sitemap all follow from this file.
   Pages here: `/to-auckland-airport`, `/from-auckland-airport`, `/pricing` (footer link only, `footer: true`; copy in `locales/pricing/<lang>.js`; states no fares; re-check the platform's `api/_lib/pricing.js` before changing it), and five `/areas/<slug>` pages templated from `area.*`.
+- An area may carry its own title, description, a "local knowledge" section and
+  extra FAQs under `areas.<slug>` in the locales (North Shore does, added
+  2026-12-15 from Search Console data); all six languages must then have them.
 - `src/components/pages/ContentPage.jsx` renders any page in `PAGES`;
   `AreaLanding.jsx` renders an area page; `Home.jsx` is this site's own.
 - `src/components/Sections.jsx` and `layout/*` use only semantic classes
