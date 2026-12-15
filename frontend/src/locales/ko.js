@@ -147,7 +147,25 @@ export default {
   },
   areas: {
     'auckland-cbd': { name: '오클랜드 시내' },
-    'north-shore': { name: '노스쇼어' },
+    // North Shore has its own title, description, local section and extra
+    // FAQs on top of the shared area template (see AreaLanding.jsx).
+    'north-shore': {
+      name: '노스쇼어',
+      metaTitle: "노스쇼어(North Shore) 공항 셔틀, 도어 투 도어",
+      metaDesc: "노스쇼어(North Shore)와 오클랜드 공항을 잇는 도어 투 도어 공항 셔틀. Takapuna, Albany, Devonport, Browns Bay에서 픽업. 고정 요금, 온라인 예약.",
+      localEyebrow: "현지 도로 정보",
+      localTitle: "노스쇼어에서 공항으로 가는 길",
+      local: [
+        { title: "Harbour Bridge를 건넙니다", text: "노스쇼어에서 출발하는 대부분의 이동은 Harbour Bridge(하버 브리지)를 건너 고속도로로 공항까지 갑니다. 평일 아침에는 시내 방향이 가장 막힙니다." },
+        { title: "Albany와 북부 지역에서", text: "Albany, Greenhithe와 인근 지역에서는 Upper Harbour 고속도로가 더 빠른 경우가 많습니다. 기사가 당일 상황에 맞춰 경로를 고릅니다." },
+        { title: "혼잡 시간대를 감안하세요", text: "비혼잡 시간대 소요 시간은 {{time}}입니다. 평일 아침과 저녁 혼잡 시간에는 훨씬 더 걸릴 수 있으니, 확실하지 않으면 더 이른 픽업 시간을 예약하세요." },
+      ],
+      faqs: [
+        { q: "Devonport와 East Coast Bays에서도 픽업하나요?", a: "네. Devonport와 Takapuna부터 Browns Bay, Torbay, Long Bay까지 노스쇼어의 모든 지역에서 픽업합니다." },
+        { q: "아침 항공편이면 노스쇼어에서 얼마나 일찍 출발해야 하나요?", a: "공항에 도착해야 하는 시간에서 거꾸로 계산해 비혼잡 시간대 소요 시간 {{time}}을 더하고, 평일 아침 다리 정체를 감안해 여유를 더 두세요. 확실하지 않으면 더 이른 픽업 시간을 선택하세요." },
+        { q: "착륙 후 노스쇼어 집까지 데려다 주나요?", a: "네. 기사가 도착 구역에서 만나 노스쇼어 주소까지 모셔다 드립니다. 국내선 도착 후 30분, 국제선 도착 후 60분까지 무료로 기다립니다." },
+      ],
+    },
     'west-auckland': { name: '웨스트 오클랜드' },
     'south-auckland': { name: '사우스 오클랜드' },
     'east-auckland': { name: '이스트 오클랜드' },

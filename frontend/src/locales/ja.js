@@ -147,7 +147,25 @@ export default {
   },
   areas: {
     'auckland-cbd': { name: 'オークランド市内中心部' },
-    'north-shore': { name: 'ノースショア' },
+    // North Shore has its own title, description, local section and extra
+    // FAQs on top of the shared area template (see AreaLanding.jsx).
+    'north-shore': {
+      name: 'ノースショア',
+      metaTitle: "ノースショア（North Shore）空港シャトル｜ドアツードア",
+      metaDesc: "ノースショア（North Shore）とオークランド空港を結ぶドアツードアの空港シャトル。Takapuna、Albany、Devonport、Browns Bay でお迎え。固定料金、オンライン予約。",
+      localEyebrow: "地元の道路事情",
+      localTitle: "ノースショアから空港へのアクセス",
+      local: [
+        { title: "Harbour Bridge を渡ります", text: "ノースショアからの多くの便は Harbour Bridge（ハーバーブリッジ）を渡り、高速道路で空港へ向かいます。平日の朝は市内方向が最も混雑します。" },
+        { title: "Albany や北部エリアから", text: "Albany、Greenhithe とその周辺からは、Upper Harbour 高速道路のほうが早いことが多いです。当日の状況を見てドライバーがルートを選びます。" },
+        { title: "混雑時間帯に余裕を", text: "オフピーク時の所要時間は{{time}}です。平日の朝夕のピークはかなり長くなることがあるため、迷ったら早めのお迎え時刻をご予約ください。" },
+      ],
+      faqs: [
+        { q: "Devonport や East Coast Bays にも迎えに来てもらえますか？", a: "はい。Devonport、Takapuna から Browns Bay、Torbay、Long Bay まで、ノースショアのすべての地区にお迎えにあがります。" },
+        { q: "朝の便の場合、ノースショアをどのくらい早く出ればよいですか？", a: "空港に着いていたい時刻から逆算し、オフピーク時の所要時間{{time}}を足し、さらに平日朝の橋の渋滞分を加えてください。迷ったら早めのお迎え時刻をお選びください。" },
+        { q: "到着後、ノースショアの自宅まで送ってもらえますか？", a: "はい。ドライバーが到着エリアでお迎えし、ノースショアのご住所までお送りします。国内線到着後は30分、国際線到着後は60分まで無料でお待ちします。" },
+      ],
+    },
     'west-auckland': { name: 'ウェストオークランド' },
     'south-auckland': { name: 'サウスオークランド' },
     'east-auckland': { name: 'イーストオークランド' },

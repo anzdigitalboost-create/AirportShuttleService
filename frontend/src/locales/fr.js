@@ -147,7 +147,25 @@ export default {
   },
   areas: {
     'auckland-cbd': { name: "Centre-ville d'Auckland" },
-    'north-shore': { name: "North Shore" },
+    // North Shore has its own title, description, local section and extra
+    // FAQs on top of the shared area template (see AreaLanding.jsx).
+    'north-shore': {
+      name: "North Shore",
+      metaTitle: "Navette aéroport North Shore, de porte à porte",
+      metaDesc: "Navette de porte à porte entre North Shore et l'aéroport d'Auckland. Prises en charge à Takapuna, Albany, Devonport et Browns Bay. Prix fixe, réservation en ligne.",
+      localEyebrow: "Connaissance du terrain",
+      localTitle: "Rejoindre l'aéroport depuis North Shore",
+      local: [
+        { title: "Par le Harbour Bridge", text: "La plupart des trajets depuis North Shore passent par le Harbour Bridge puis continuent par l'autoroute jusqu'à l'aéroport. La circulation vers le centre est la plus dense les matins de semaine." },
+        { title: "Depuis Albany et le nord", text: "Depuis Albany, Greenhithe et les quartiers voisins, l'autoroute Upper Harbour est souvent plus rapide. Votre chauffeur choisit l'itinéraire le jour même." },
+        { title: "Prévoyez les heures de pointe", text: "Le trajet hors pointe dure {{time}}. Aux heures de pointe du matin et du soir en semaine, il peut être nettement plus long : en cas de doute, réservez la prise en charge la plus tôt." },
+      ],
+      faqs: [
+        { q: "Venez-vous chercher à Devonport et dans les East Coast Bays ?", a: "Oui. Nous venons dans tous les quartiers de North Shore, de Devonport et Takapuna jusqu'à Browns Bay, Torbay et Long Bay." },
+        { q: "Combien de temps à l'avance faut-il quitter North Shore pour un vol du matin ?", a: "Partez de l'heure à laquelle vous devez être à l'aéroport, ajoutez les {{time}} du trajet hors pointe, puis une marge pour la circulation sur le pont les matins de semaine. En cas de doute, choisissez la prise en charge la plus tôt." },
+        { q: "Pouvez-vous nous ramener à North Shore après l'atterrissage ?", a: "Oui. Votre chauffeur vous attend dans la zone des arrivées et vous conduit à votre adresse à North Shore. L'attente est gratuite pendant 30 minutes après une arrivée intérieure et 60 minutes après une arrivée internationale." },
+      ],
+    },
     'west-auckland': { name: "West Auckland" },
     'south-auckland': { name: "South Auckland" },
     'east-auckland': { name: "East Auckland" },

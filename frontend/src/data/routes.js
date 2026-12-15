@@ -29,7 +29,11 @@ export const ROUTES = [
   // area.metaDesc with each language's own name, drive time and suburbs.
   ...Object.entries(AREAS).map(([slug, a]) => {
     const vars = { name: en.areas[slug].name, time: fill(en.common.minutes, { range: a.driveTime }), suburbs: a.suburbs.slice(0, 4).join(', ') }
-    return { path: `/areas/${slug}`, title: fill(en.area.metaTitle, vars), desc: fill(en.area.metaDesc, vars), priority: 0.8, changefreq: 'monthly', titleKey: 'area.metaTitle', descKey: 'area.metaDesc', area: slug }
+    // An area with its own metaTitle / metaDesc (north-shore) uses those.
+    const own = en.areas[slug]
+    const titleKey = own.metaTitle ? `areas.${slug}.metaTitle` : 'area.metaTitle'
+    const descKey = own.metaDesc ? `areas.${slug}.metaDesc` : 'area.metaDesc'
+    return { path: `/areas/${slug}`, title: fill(own.metaTitle || en.area.metaTitle, vars), desc: fill(own.metaDesc || en.area.metaDesc, vars), priority: 0.8, changefreq: 'monthly', titleKey, descKey, area: slug }
   }),
   page('/about', en.meta.about, 0.5, 'yearly', keys('meta.about')),
   page('/contact', en.meta.contact, 0.5, 'yearly', keys('meta.contact')),

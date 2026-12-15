@@ -151,7 +151,25 @@ export default {
   },
   areas: {
     'auckland-cbd': { name: 'Auckland CBD' },
-    'north-shore': { name: 'North Shore' },
+    // North Shore has its own title, description, local section and extra
+    // FAQs on top of the shared area template (see AreaLanding.jsx).
+    'north-shore': {
+      name: 'North Shore',
+      metaTitle: "North Shore Airport Shuttle, Door to Door",
+      metaDesc: "Door-to-door airport shuttle between the North Shore and Auckland Airport. Pickups in Takapuna, Albany, Devonport and Browns Bay. Fixed price, book online.",
+      localEyebrow: "Local knowledge",
+      localTitle: "Getting From the North Shore to the Airport",
+      local: [
+        { title: "Over the Harbour Bridge", text: "Most North Shore trips cross the Harbour Bridge and carry on by motorway to the airport. Traffic towards the city is heaviest on weekday mornings." },
+        { title: "From Albany and the upper Shore", text: "From Albany, Greenhithe and nearby suburbs, the Upper Harbour motorway is often the quicker way. Your driver picks the route on the day." },
+        { title: "Allow for the peaks", text: "The off-peak drive is {{time}}. Weekday morning and evening peaks can add a good deal more, so book the earlier pickup if you are unsure." },
+      ],
+      faqs: [
+        { q: "Do you pick up from Devonport and the East Coast Bays?", a: "Yes. We pick up in every North Shore suburb, from Devonport and Takapuna up to Browns Bay, Torbay and Long Bay." },
+        { q: "How early should I leave the North Shore for a morning flight?", a: "Work back from the time you need to be at the airport, add the {{time}} off-peak drive, then add extra for bridge traffic on weekday mornings. If in doubt, choose the earlier pickup." },
+        { q: "Can you bring us home to the North Shore after we land?", a: "Yes. Your driver meets you in the arrivals area and drives you to your North Shore address. Waiting is free for 30 minutes after a domestic arrival and 60 minutes after an international one." },
+      ],
+    },
     'west-auckland': { name: 'West Auckland' },
     'south-auckland': { name: 'South Auckland' },
     'east-auckland': { name: 'East Auckland' },
@@ -159,8 +177,8 @@ export default {
   meta: {
     ...shared.meta,
     pricing: pricing.meta,
-    siteTitle: 'Airport Shuttle Service — Auckland Airport, Door to Door',
-    home: { desc: 'Airport Shuttle Service runs private door-to-door transfers to and from Auckland Airport, 24/7. Flight tracking, free waiting time and a fixed price. Book online in 60 seconds.' },
+    siteTitle: 'Airport Shuttle Service Auckland — Door-to-Door Airport Shuttle',
+    home: { desc: 'Door-to-door airport shuttle service to and from Auckland Airport, 24 hours a day. Private vehicle, flight tracking, free waiting time and a fixed price. Book online.' },
     departures: { title: 'Shuttle to Auckland Airport — Private Pickup', desc: 'Private shuttle to Auckland Airport from any Auckland address. Choose your pickup time, see a fixed price and be dropped at the terminal door.' },
     arrivals: { title: 'Shuttle from Auckland Airport to Your Door', desc: 'Private shuttle from Auckland Airport to your door. Driver waiting in arrivals, flight tracked, 30 to 60 minutes of free waiting time and a fixed price.' },
   },
