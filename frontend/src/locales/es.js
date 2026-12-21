@@ -146,7 +146,21 @@ export default {
     metaDesc: "Servicio de shuttle privado al aeropuerto entre {{name}} y el aeropuerto de Auckland. Trayecto habitual de {{time}} fuera de hora punta. Recogidas en {{suburbs}} y alrededores. Precio fijo, seguimiento de vuelos, reserva en línea.",
   },
   areas: {
-    'auckland-cbd': { name: "Auckland Centro" },
+    'auckland-cbd': {
+      name: "Auckland Centro",
+      localEyebrow: "Conocimiento local",
+      localTitle: "Cómo se llega del centro al aeropuerto",
+      local: [
+        { title: "Hoteles y apartamentos", text: "Indique el nombre del hotel o del edificio y la dirección. Su conductor llega a la entrada principal a la hora reservada." },
+        { title: "Cuente con el tráfico del centro", text: "El trayecto fuera de hora punta es de {{time}}. Salir de las calles del centro es lo que más tarda en las horas punta y las noches con eventos." },
+        { title: "Desde las terminales de cruceros", text: "Queens Wharf y Princes Wharf están en el CBD. Indique el muelle como dirección de recogida para ir al aeropuerto." },
+      ],
+      faqs: [
+        { q: "¿Recogen en hoteles del centro?", a: "Sí. Recogemos en hoteles, apartamentos con servicios y oficinas del CBD, Viaduct, Parnell, Newmarket y Ponsonby." },
+        { q: "¿Pueden llevarnos de un crucero al aeropuerto?", a: "Sí. Indique Queens Wharf o Princes Wharf como dirección de recogida y denos su número de vuelo. Deje un buen margen entre el atraque del barco y su vuelo." },
+        { q: "¿Con cuánta antelación debo salir del centro para un vuelo de mañana?", a: "Calcule hacia atrás desde la hora a la que debe estar en el aeropuerto, sume los {{time}} del trayecto fuera de hora punta y añada un margen por el tráfico del centro las mañanas laborables. Si tiene dudas, elija la recogida más temprana." },
+      ],
+    },
     // North Shore has its own title, description, local section and extra
     // FAQs on top of the shared area template (see AreaLanding.jsx).
     'north-shore': {
@@ -166,9 +180,51 @@ export default {
         { q: "¿Pueden llevarnos a casa en North Shore al aterrizar?", a: "Sí. Su conductor le espera en la zona de llegadas y le lleva a su dirección en North Shore. La espera es gratuita durante 30 minutos tras una llegada nacional y 60 minutos tras una internacional." },
       ],
     },
-    'west-auckland': { name: "West Auckland" },
-    'south-auckland': { name: "South Auckland" },
-    'east-auckland': { name: "East Auckland" },
+    'west-auckland': {
+      name: "West Auckland",
+      localEyebrow: "Conocimiento local",
+      localTitle: "Cómo se llega de West Auckland al aeropuerto",
+      local: [
+        { title: "Por el túnel de Waterview", text: "Desde Henderson, Te Atatu y Massey, la mayoría de los trayectos toman la autopista Northwestern y el túnel de Waterview, y siguen por autopista hacia el sur hasta el aeropuerto." },
+        { title: "Desde New Lynn y Titirangi", text: "Desde New Lynn, Avondale, Glen Eden y Titirangi, lo habitual es entrar directamente en la autopista Southwestern. Su conductor elige la ruta ese mismo día." },
+        { title: "Cuanto más lejos, más tiempo", text: "La referencia fuera de hora punta es de {{time}}. Desde Kumeu y Hobsonville cuente con más, y aún más en las horas punta de los días laborables." },
+      ],
+      faqs: [
+        { q: "¿Recogen en Kumeu, Hobsonville y West Harbour?", a: "Sí. Recogemos en todo West Auckland, desde Avondale y New Lynn hasta Hobsonville, West Harbour y Kumeu." },
+        { q: "¿Con cuánta antelación debo salir de West Auckland para un vuelo de mañana?", a: "Calcule hacia atrás desde la hora a la que debe estar en el aeropuerto, sume los {{time}} del trayecto fuera de hora punta y añada un margen por el tráfico de la autopista Northwestern las mañanas laborables. Si tiene dudas, elija la recogida más temprana." },
+        { q: "¿Pueden recogernos en el aeropuerto a altas horas de la noche?", a: "Sí, a cualquier hora. Las recogidas entre las 23:00 y las 5:59 añaden un recargo nocturno de 10 a 20 NZD según el tamaño del vehículo, que se muestra en el precio antes de pagar." },
+      ],
+    },
+    'south-auckland': {
+      name: "South Auckland",
+      localEyebrow: "Conocimiento local",
+      localTitle: "Cómo se llega de South Auckland al aeropuerto",
+      local: [
+        { title: "La zona más cercana al aeropuerto", text: "Mangere, Papatoetoe y Manukau están a poca distancia de las terminales, así que la recogida puede ser más tarde que desde el resto de la ciudad." },
+        { title: "Desde Papakura, Drury y Pukekohe", text: "Estos trayectos suben por la autopista Southern y cruzan hacia el aeropuerto. Desde Pukekohe cuente con más tiempo del habitual." },
+        { title: "Cerca no significa a última hora", text: "El trayecto fuera de hora punta es de {{time}}, pero los horarios de facturación no cambian, y la reserva en línea se cierra 24 horas antes de la recogida." },
+      ],
+      faqs: [
+        { q: "¿Recogen en Pukekohe, Drury y Karaka?", a: "Sí. Recogemos en todo South Auckland, desde Mangere y Manukau hasta Karaka, Drury y Pukekohe." },
+        { q: "¿Merece la pena reservar un traslado para un trayecto corto al aeropuerto?", a: "Tiene una hora de recogida fija en su puerta, un precio cerrado antes de pagar y no necesita aparcar en el aeropuerto. El vehículo es solo para su grupo." },
+        { q: "¿Pueden recogernos en el aeropuerto a altas horas de la noche?", a: "Sí, a cualquier hora. Las recogidas entre las 23:00 y las 5:59 añaden un recargo nocturno de 10 a 20 NZD según el tamaño del vehículo, que se muestra en el precio antes de pagar." },
+      ],
+    },
+    'east-auckland': {
+      name: "East Auckland",
+      localEyebrow: "Conocimiento local",
+      localTitle: "Cómo se llega de East Auckland al aeropuerto",
+      local: [
+        { title: "Hasta la autopista", text: "Desde Howick, Botany y Pakuranga, la mayoría de los trayectos pasan por East Tamaki hasta la autopista y siguen al aeropuerto." },
+        { title: "Desde las bahías del este", text: "Desde St Heliers, Mission Bay y Glen Innes, lo habitual es ir por Ellerslie u Onehunga hasta la autopista. Su conductor elige la ruta ese mismo día." },
+        { title: "Beachlands lleva más tiempo", text: "La referencia fuera de hora punta es de {{time}}. Desde Beachlands cuente con más, y aún más en las horas punta de los días laborables." },
+      ],
+      faqs: [
+        { q: "¿Recogen en Beachlands y Bucklands Beach?", a: "Sí. Recogemos en todo East Auckland, desde Mission Bay y St Heliers hasta Bucklands Beach, Howick y Beachlands." },
+        { q: "¿Con cuánta antelación debo salir de East Auckland para un vuelo de mañana?", a: "Calcule hacia atrás desde la hora a la que debe estar en el aeropuerto, sume los {{time}} del trayecto fuera de hora punta y añada un margen por el tráfico de Pakuranga y East Tamaki las mañanas laborables. Si tiene dudas, elija la recogida más temprana." },
+        { q: "¿Pueden llevarnos a casa en East Auckland al aterrizar?", a: "Sí. Su conductor le espera en la zona de llegadas y le lleva a su dirección en East Auckland. La espera es gratuita durante 30 minutos tras una llegada nacional y 60 minutos tras una internacional." },
+      ],
+    },
   },
   meta: {
     ...shared.meta,

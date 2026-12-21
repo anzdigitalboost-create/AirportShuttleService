@@ -146,7 +146,21 @@ export default {
     metaDesc: '{{name}}とオークランド空港を結ぶ貸切の空港シャトルサービス。混雑時間帯以外の所要時間の目安は{{time}}。{{suburbs}}とその周辺でお迎え。固定料金、フライト追跡、オンライン予約。',
   },
   areas: {
-    'auckland-cbd': { name: 'オークランド市内中心部' },
+    'auckland-cbd': {
+      name: 'オークランド市内中心部',
+      localEyebrow: "地元の道路事情",
+      localTitle: "市内中心部から空港へのアクセス",
+      local: [
+        { title: "ホテルやアパート", text: "ホテル名または建物名と住所をお知らせください。ドライバーがご予約の時刻に正面入口へ伺います。" },
+        { title: "市内の交通に余裕を", text: "オフピーク時の所要時間は{{time}}です。平日のピーク時やイベントのある夜は、中心部を抜けるのに最も時間がかかります。" },
+        { title: "クルーズターミナルから", text: "Queens Wharf と Princes Wharf は CBD にあります。お迎え先に埠頭を入力すれば空港までお送りします。" },
+      ],
+      faqs: [
+        { q: "市内中心部のホテルにも迎えに来てもらえますか？", a: "はい。CBD、Viaduct、Parnell、Newmarket、Ponsonby のホテル、サービスアパートメント、オフィスにお迎えにあがります。" },
+        { q: "クルーズ船から空港まで送ってもらえますか？", a: "はい。お迎え先に Queens Wharf または Princes Wharf を入力し、便名をお知らせください。船の着岸からフライトまで十分な余裕を取ってください。" },
+        { q: "朝の便の場合、市内中心部をどのくらい早く出ればよいですか？", a: "空港に着いていたい時刻から逆算し、オフピーク時の所要時間{{time}}を足し、さらに平日朝の市内の渋滞の分を加えてください。迷ったら早めのお迎え時刻をお選びください。" },
+      ],
+    },
     // North Shore has its own title, description, local section and extra
     // FAQs on top of the shared area template (see AreaLanding.jsx).
     'north-shore': {
@@ -166,9 +180,51 @@ export default {
         { q: "到着後、ノースショアの自宅まで送ってもらえますか？", a: "はい。ドライバーが到着エリアでお迎えし、ノースショアのご住所までお送りします。国内線到着後は30分、国際線到着後は60分まで無料でお待ちします。" },
       ],
     },
-    'west-auckland': { name: 'ウェストオークランド' },
-    'south-auckland': { name: 'サウスオークランド' },
-    'east-auckland': { name: 'イーストオークランド' },
+    'west-auckland': {
+      name: 'ウェストオークランド',
+      localEyebrow: "地元の道路事情",
+      localTitle: "West Auckland から空港へのアクセス",
+      local: [
+        { title: "Waterview トンネル経由", text: "Henderson、Te Atatu、Massey からは、多くの場合 Northwestern 高速道路と Waterview トンネルを通り、高速道路を南下して空港へ向かいます。" },
+        { title: "New Lynn や Titirangi から", text: "New Lynn、Avondale、Glen Eden、Titirangi からは、通常そのまま Southwestern 高速道路に入ります。当日の状況を見てドライバーがルートを選びます。" },
+        { title: "遠いほど時間がかかります", text: "オフピーク時の目安は{{time}}です。Kumeu や Hobsonville からは余裕を見て、平日のピーク時はさらに多めに見てください。" },
+      ],
+      faqs: [
+        { q: "Kumeu、Hobsonville、West Harbour にも迎えに来てもらえますか？", a: "はい。Avondale、New Lynn から Hobsonville、West Harbour、Kumeu まで、West Auckland 全域でお迎えにあがります。" },
+        { q: "朝の便の場合、West Aucklandをどのくらい早く出ればよいですか？", a: "空港に着いていたい時刻から逆算し、オフピーク時の所要時間{{time}}を足し、さらに平日朝のNorthwestern 高速道路の渋滞の分を加えてください。迷ったら早めのお迎え時刻をお選びください。" },
+        { q: "深夜でも空港に迎えに来てもらえますか？", a: "はい、何時でも可能です。午後11時から午前5時59分のお迎えには車両サイズに応じて10〜20 NZドルの深夜割増料金が加算され、お支払い前に料金に表示されます。" },
+      ],
+    },
+    'south-auckland': {
+      name: 'サウスオークランド',
+      localEyebrow: "地元の道路事情",
+      localTitle: "South Auckland から空港へのアクセス",
+      local: [
+        { title: "空港にいちばん近いエリア", text: "Mangere、Papatoetoe、Manukau はターミナルまで短時間のため、お迎え時刻をほかの地域より遅めにできます。" },
+        { title: "Papakura、Drury、Pukekohe から", text: "Southern 高速道路を北上し、空港方面へ入ります。Pukekohe からは目安より多めに時間を見てください。" },
+        { title: "近くても直前予約はできません", text: "オフピーク時の所要時間は{{time}}ですが、航空会社のチェックイン時刻は変わりません。オンライン予約はお迎えの24時間前に締め切ります。" },
+      ],
+      faqs: [
+        { q: "Pukekohe、Drury、Karaka にも迎えに来てもらえますか？", a: "はい。Mangere、Manukau から Karaka、Drury、Pukekohe まで、South Auckland 全域でお迎えにあがります。" },
+        { q: "空港まで近い場合でも、事前予約のシャトルを使う意味はありますか？", a: "決まった時刻にご自宅までお迎えにあがり、料金はお支払い前に確定し、空港の駐車場を手配する必要もありません。車両はお客様のグループ専用です。" },
+        { q: "深夜でも空港に迎えに来てもらえますか？", a: "はい、何時でも可能です。午後11時から午前5時59分のお迎えには車両サイズに応じて10〜20 NZドルの深夜割増料金が加算され、お支払い前に料金に表示されます。" },
+      ],
+    },
+    'east-auckland': {
+      name: 'イーストオークランド',
+      localEyebrow: "地元の道路事情",
+      localTitle: "East Auckland から空港へのアクセス",
+      local: [
+        { title: "高速道路まで", text: "Howick、Botany、Pakuranga からは、多くの場合 East Tamaki を抜けて高速道路に入り、空港へ向かいます。" },
+        { title: "東部の湾岸エリアから", text: "St Heliers、Mission Bay、Glen Innes からは、通常 Ellerslie または Onehunga を経由して高速道路に入ります。当日の状況を見てドライバーがルートを選びます。" },
+        { title: "Beachlands は時間がかかります", text: "オフピーク時の目安は{{time}}です。Beachlands からは余裕を見て、平日のピーク時はさらに多めに見てください。" },
+      ],
+      faqs: [
+        { q: "Beachlands や Bucklands Beach にも迎えに来てもらえますか？", a: "はい。Mission Bay、St Heliers から Bucklands Beach、Howick、Beachlands まで、East Auckland 全域でお迎えにあがります。" },
+        { q: "朝の便の場合、East Aucklandをどのくらい早く出ればよいですか？", a: "空港に着いていたい時刻から逆算し、オフピーク時の所要時間{{time}}を足し、さらに平日朝のPakuranga や East Tamaki 周辺の渋滞の分を加えてください。迷ったら早めのお迎え時刻をお選びください。" },
+        { q: "到着後、East Aucklandの自宅まで送ってもらえますか？", a: "はい。ドライバーが到着エリアでお迎えし、East Aucklandのご住所までお送りします。国内線到着後は30分、国際線到着後は60分まで無料でお待ちします。" },
+      ],
+    },
   },
   meta: {
     ...shared.meta,
