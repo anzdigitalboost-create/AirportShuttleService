@@ -150,7 +150,21 @@ export default {
     metaDesc: 'Private airport shuttle service between {{name}} and Auckland Airport. Typical drive {{time}} off-peak. Pickups in {{suburbs}} and nearby. Fixed price, flight tracking, book online.',
   },
   areas: {
-    'auckland-cbd': { name: 'Auckland CBD' },
+    'auckland-cbd': {
+      name: 'Auckland CBD',
+      localEyebrow: "Local knowledge",
+      localTitle: "Getting From the City Centre to the Airport",
+      local: [
+        { title: "Hotels and apartments", text: "Give the hotel or building name with the street address. Your driver comes to the main entrance at the time you booked." },
+        { title: "Allow for city traffic", text: "The off-peak drive is {{time}}. Getting out of the central streets takes longest at weekday peaks and on event nights." },
+        { title: "From the cruise terminals", text: "Queens Wharf and Princes Wharf are in the CBD. Enter the wharf as your pickup address for a ride to the airport." },
+      ],
+      faqs: [
+        { q: "Do you pick up from hotels in the city centre?", a: "Yes. We pick up from hotels, serviced apartments and offices across the CBD, the Viaduct, Parnell, Newmarket and Ponsonby." },
+        { q: "Can you take us from a cruise ship to the airport?", a: "Yes. Enter Queens Wharf or Princes Wharf as the pickup address and give us your flight number. Leave a good margin between the ship docking and your flight." },
+        { q: "How early should I leave the CBD for a morning flight?", a: "Work back from the time you need to be at the airport, add the {{time}} off-peak drive, then add extra for city traffic on weekday mornings. If in doubt, choose the earlier pickup." },
+      ],
+    },
     // North Shore has its own title, description, local section and extra
     // FAQs on top of the shared area template (see AreaLanding.jsx).
     'north-shore': {
@@ -170,9 +184,51 @@ export default {
         { q: "Can you bring us home to the North Shore after we land?", a: "Yes. Your driver meets you in the arrivals area and drives you to your North Shore address. Waiting is free for 30 minutes after a domestic arrival and 60 minutes after an international one." },
       ],
     },
-    'west-auckland': { name: 'West Auckland' },
-    'south-auckland': { name: 'South Auckland' },
-    'east-auckland': { name: 'East Auckland' },
+    'west-auckland': {
+      name: 'West Auckland',
+      localEyebrow: "Local knowledge",
+      localTitle: "Getting From West Auckland to the Airport",
+      local: [
+        { title: "Through the Waterview Tunnel", text: "From Henderson, Te Atatu and Massey, most trips take the Northwestern motorway and the Waterview Tunnel, then the motorway south to the airport." },
+        { title: "From New Lynn and Titirangi", text: "From New Lynn, Avondale, Glen Eden and Titirangi, the drive usually joins the Southwestern motorway directly. Your driver picks the route on the day." },
+        { title: "Further out takes longer", text: "The off-peak guide is {{time}}. From Kumeu and Hobsonville allow more, and more again at weekday peaks." },
+      ],
+      faqs: [
+        { q: "Do you pick up from Kumeu, Hobsonville and West Harbour?", a: "Yes. We pick up across West Auckland, from Avondale and New Lynn out to Hobsonville, West Harbour and Kumeu." },
+        { q: "How early should I leave West Auckland for a morning flight?", a: "Work back from the time you need to be at the airport, add the {{time}} off-peak drive, then add extra for the Northwestern motorway on weekday mornings. If in doubt, choose the earlier pickup." },
+        { q: "Can you collect us from the airport late at night?", a: "Yes, at any hour. Pickups from 11pm to 5:59am add a night surcharge of $10 to $20, depending on vehicle size, shown in the price before you pay." },
+      ],
+    },
+    'south-auckland': {
+      name: 'South Auckland',
+      localEyebrow: "Local knowledge",
+      localTitle: "Getting From South Auckland to the Airport",
+      local: [
+        { title: "The closest part of Auckland", text: "Mangere, Papatoetoe and Manukau are a short drive from the terminals, so pickup times can be later than from the rest of the city." },
+        { title: "From Papakura, Drury and Pukekohe", text: "These trips come up the Southern motorway and across to the airport. From Pukekohe allow more than the typical time." },
+        { title: "Short does not mean last minute", text: "The off-peak drive is {{time}}, but airline check-in times stay the same, and online booking closes 24 hours before pickup." },
+      ],
+      faqs: [
+        { q: "Do you pick up from Pukekohe, Drury and Karaka?", a: "Yes. We pick up across South Auckland, from Mangere and Manukau down to Karaka, Drury and Pukekohe." },
+        { q: "Is a pre-booked shuttle worth it for a short trip to the airport?", a: "It gives you a set pickup time at your door, a price fixed before you pay and no airport parking to arrange. The vehicle is for your group only." },
+        { q: "Can you collect us from the airport late at night?", a: "Yes, at any hour. Pickups from 11pm to 5:59am add a night surcharge of $10 to $20, depending on vehicle size, shown in the price before you pay." },
+      ],
+    },
+    'east-auckland': {
+      name: 'East Auckland',
+      localEyebrow: "Local knowledge",
+      localTitle: "Getting From East Auckland to the Airport",
+      local: [
+        { title: "Across to the motorway", text: "From Howick, Botany and Pakuranga, most trips run through East Tamaki to the motorway and on to the airport." },
+        { title: "From the eastern bays", text: "From St Heliers, Mission Bay and Glen Innes, the drive usually goes through Ellerslie or Onehunga to the motorway. Your driver picks the route on the day." },
+        { title: "Beachlands takes longer", text: "The off-peak guide is {{time}}. From Beachlands allow more, and more again at weekday peaks." },
+      ],
+      faqs: [
+        { q: "Do you pick up from Beachlands and Bucklands Beach?", a: "Yes. We pick up across East Auckland, from Mission Bay and St Heliers out to Bucklands Beach, Howick and Beachlands." },
+        { q: "How early should I leave East Auckland for a morning flight?", a: "Work back from the time you need to be at the airport, add the {{time}} off-peak drive, then add extra for traffic through Pakuranga and East Tamaki on weekday mornings. If in doubt, choose the earlier pickup." },
+        { q: "Can you bring us home to East Auckland after we land?", a: "Yes. Your driver meets you in the arrivals area and takes you to your address in East Auckland. Waiting is free for 30 minutes after a domestic arrival and 60 minutes after an international one." },
+      ],
+    },
   },
   meta: {
     ...shared.meta,

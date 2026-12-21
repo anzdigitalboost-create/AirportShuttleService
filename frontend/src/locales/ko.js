@@ -146,7 +146,21 @@ export default {
     metaDesc: '{{name}}와 오클랜드 공항을 오가는 전용 공항 셔틀 서비스. 혼잡하지 않은 시간대 일반 소요 시간 {{time}}. {{suburbs}} 및 인근에서 픽업. 고정 요금, 항공편 추적, 온라인 예약.',
   },
   areas: {
-    'auckland-cbd': { name: '오클랜드 시내' },
+    'auckland-cbd': {
+      name: '오클랜드 시내',
+      localEyebrow: "현지 도로 정보",
+      localTitle: "시내 중심에서 공항으로 가는 길",
+      local: [
+        { title: "호텔과 아파트", text: "호텔이나 건물 이름과 도로명 주소를 알려 주세요. 기사가 예약하신 시간에 정문으로 갑니다." },
+        { title: "시내 교통을 감안하세요", text: "비혼잡 시간대 소요 시간은 {{time}}입니다. 평일 혼잡 시간과 행사가 있는 저녁에는 중심가를 빠져나가는 데 가장 오래 걸립니다." },
+        { title: "크루즈 터미널에서", text: "Queens Wharf와 Princes Wharf는 CBD에 있습니다. 픽업 주소에 부두를 입력하면 공항까지 모셔다 드립니다." },
+      ],
+      faqs: [
+        { q: "시내 중심 호텔에서도 픽업하나요?", a: "네. CBD, Viaduct, Parnell, Newmarket, Ponsonby의 호텔, 서비스 아파트, 사무실에서 픽업합니다." },
+        { q: "크루즈선에서 공항까지 데려다 주나요?", a: "네. 픽업 주소에 Queens Wharf나 Princes Wharf를 입력하고 항공편 번호를 알려 주세요. 배가 도착하는 시간과 항공편 사이에 여유를 충분히 두세요." },
+        { q: "아침 항공편이면 시내 중심에서 얼마나 일찍 출발해야 하나요?", a: "공항에 도착해야 하는 시간에서 거꾸로 계산해 비혼잡 시간대 소요 시간 {{time}}을 더하고, 평일 아침 시내 정체를 감안해 여유를 더 두세요. 확실하지 않으면 더 이른 픽업 시간을 선택하세요." },
+      ],
+    },
     // North Shore has its own title, description, local section and extra
     // FAQs on top of the shared area template (see AreaLanding.jsx).
     'north-shore': {
@@ -166,9 +180,51 @@ export default {
         { q: "착륙 후 노스쇼어 집까지 데려다 주나요?", a: "네. 기사가 도착 구역에서 만나 노스쇼어 주소까지 모셔다 드립니다. 국내선 도착 후 30분, 국제선 도착 후 60분까지 무료로 기다립니다." },
       ],
     },
-    'west-auckland': { name: '웨스트 오클랜드' },
-    'south-auckland': { name: '사우스 오클랜드' },
-    'east-auckland': { name: '이스트 오클랜드' },
+    'west-auckland': {
+      name: '웨스트 오클랜드',
+      localEyebrow: "현지 도로 정보",
+      localTitle: "West Auckland에서 공항으로 가는 길",
+      local: [
+        { title: "Waterview 터널 경유", text: "Henderson, Te Atatu, Massey에서는 대부분 Northwestern 고속도로와 Waterview 터널을 지나 고속도로를 따라 남쪽 공항으로 갑니다." },
+        { title: "New Lynn과 Titirangi에서", text: "New Lynn, Avondale, Glen Eden, Titirangi에서는 보통 Southwestern 고속도로로 바로 진입합니다. 기사가 당일 상황에 맞춰 경로를 고릅니다." },
+        { title: "멀수록 더 걸립니다", text: "비혼잡 시간대 기준은 {{time}}입니다. Kumeu와 Hobsonville에서는 여유를 더 두고, 평일 혼잡 시간에는 더 넉넉히 잡으세요." },
+      ],
+      faqs: [
+        { q: "Kumeu, Hobsonville, West Harbour에서도 픽업하나요?", a: "네. Avondale과 New Lynn부터 Hobsonville, West Harbour, Kumeu까지 West Auckland 전역에서 픽업합니다." },
+        { q: "아침 항공편이면 West Auckland에서 얼마나 일찍 출발해야 하나요?", a: "공항에 도착해야 하는 시간에서 거꾸로 계산해 비혼잡 시간대 소요 시간 {{time}}을 더하고, 평일 아침 Northwestern 고속도로 정체를 감안해 여유를 더 두세요. 확실하지 않으면 더 이른 픽업 시간을 선택하세요." },
+        { q: "늦은 밤에도 공항으로 픽업하러 오나요?", a: "네, 어느 시간이든 가능합니다. 오후 11시부터 오전 5시 59분 사이 픽업에는 차량 크기에 따라 10~20 NZ달러의 야간 할증료가 추가되며, 결제 전에 요금에 표시됩니다." },
+      ],
+    },
+    'south-auckland': {
+      name: '사우스 오클랜드',
+      localEyebrow: "현지 도로 정보",
+      localTitle: "South Auckland에서 공항으로 가는 길",
+      local: [
+        { title: "공항에서 가장 가까운 지역", text: "Mangere, Papatoetoe, Manukau는 터미널까지 금방이라 다른 지역보다 픽업 시간을 늦게 잡을 수 있습니다." },
+        { title: "Papakura, Drury, Pukekohe에서", text: "Southern 고속도로를 따라 북쪽으로 올라와 공항 방향으로 들어갑니다. Pukekohe에서는 기준 시간보다 여유를 더 두세요." },
+        { title: "가깝다고 임박 예약은 안 됩니다", text: "비혼잡 시간대 소요 시간은 {{time}}이지만 항공사 체크인 시간은 그대로이고, 온라인 예약은 픽업 24시간 전에 마감됩니다." },
+      ],
+      faqs: [
+        { q: "Pukekohe, Drury, Karaka에서도 픽업하나요?", a: "네. Mangere와 Manukau부터 Karaka, Drury, Pukekohe까지 South Auckland 전역에서 픽업합니다." },
+        { q: "공항까지 가까운데도 사전 예약 셔틀이 쓸모가 있나요?", a: "정해진 시간에 집 앞으로 픽업하러 가고, 요금은 결제 전에 확정되며, 공항 주차를 따로 준비할 필요가 없습니다. 차량은 고객님 일행 전용입니다." },
+        { q: "늦은 밤에도 공항으로 픽업하러 오나요?", a: "네, 어느 시간이든 가능합니다. 오후 11시부터 오전 5시 59분 사이 픽업에는 차량 크기에 따라 10~20 NZ달러의 야간 할증료가 추가되며, 결제 전에 요금에 표시됩니다." },
+      ],
+    },
+    'east-auckland': {
+      name: '이스트 오클랜드',
+      localEyebrow: "현지 도로 정보",
+      localTitle: "East Auckland에서 공항으로 가는 길",
+      local: [
+        { title: "고속도로까지", text: "Howick, Botany, Pakuranga에서는 대부분 East Tamaki를 지나 고속도로에 올라 공항으로 갑니다." },
+        { title: "동쪽 해안 지역에서", text: "St Heliers, Mission Bay, Glen Innes에서는 보통 Ellerslie나 Onehunga를 거쳐 고속도로에 진입합니다. 기사가 당일 상황에 맞춰 경로를 고릅니다." },
+        { title: "Beachlands는 더 걸립니다", text: "비혼잡 시간대 기준은 {{time}}입니다. Beachlands에서는 여유를 더 두고, 평일 혼잡 시간에는 더 넉넉히 잡으세요." },
+      ],
+      faqs: [
+        { q: "Beachlands와 Bucklands Beach에서도 픽업하나요?", a: "네. Mission Bay와 St Heliers부터 Bucklands Beach, Howick, Beachlands까지 East Auckland 전역에서 픽업합니다." },
+        { q: "아침 항공편이면 East Auckland에서 얼마나 일찍 출발해야 하나요?", a: "공항에 도착해야 하는 시간에서 거꾸로 계산해 비혼잡 시간대 소요 시간 {{time}}을 더하고, 평일 아침 Pakuranga와 East Tamaki 일대 정체를 감안해 여유를 더 두세요. 확실하지 않으면 더 이른 픽업 시간을 선택하세요." },
+        { q: "착륙 후 East Auckland 집까지 데려다 주나요?", a: "네. 기사가 도착 구역에서 만나 East Auckland 주소까지 모셔다 드립니다. 국내선 도착 후 30분, 국제선 도착 후 60분까지 무료로 기다립니다." },
+      ],
+    },
   },
   meta: {
     ...shared.meta,

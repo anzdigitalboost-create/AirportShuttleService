@@ -146,7 +146,21 @@ export default {
     metaDesc: '往返 {{name}} 与奥克兰机场之间的私人机场接驳车服务。非高峰时段车程一般为 {{time}}。可在 {{suburbs}} 及周边上车。固定价格，航班跟踪，在线预订。',
   },
   areas: {
-    'auckland-cbd': { name: '奥克兰市中心' },
+    'auckland-cbd': {
+      name: '奥克兰市中心',
+      localEyebrow: "本地路况",
+      localTitle: "从市中心去机场怎么走",
+      local: [
+        { title: "酒店和公寓", text: "请提供酒店或大楼名称和街道地址。司机会在您预订的时间到达正门。" },
+        { title: "为市区交通留出时间", text: "非高峰车程为 {{time}}。工作日高峰和有大型活动的晚上，开出市中心街道最费时间。" },
+        { title: "从邮轮码头出发", text: "Queens Wharf 和 Princes Wharf 都在市中心。把码头填为上车地址即可前往机场。" },
+      ],
+      faqs: [
+        { q: "市中心的酒店可以上门接吗？", a: "可以。CBD、Viaduct、Parnell、Newmarket 和 Ponsonby 的酒店、服务式公寓和办公室都可以上门接。" },
+        { q: "可以从邮轮直接送我们去机场吗？", a: "可以。上车地址填写 Queens Wharf 或 Princes Wharf，并提供航班号。邮轮靠岸和航班之间请留出充足的时间。" },
+        { q: "早上的航班，从市中心应该提前多久出发？", a: "从需要到达机场的时间往前推，加上 {{time}} 的非高峰车程，再为工作日早上市区的拥堵多留一些时间。拿不准时请选更早的上车时间。" },
+      ],
+    },
     // North Shore has its own title, description, local section and extra
     // FAQs on top of the shared area template (see AreaLanding.jsx).
     'north-shore': {
@@ -166,9 +180,51 @@ export default {
         { q: "落地后可以送我们回北岸的家吗？", a: "可以。司机在到达区域与您会合，把您送到北岸的地址。国内航班到达后免费等候 30 分钟，国际航班到达后免费等候 60 分钟。" },
       ],
     },
-    'west-auckland': { name: '西奥克兰' },
-    'south-auckland': { name: '南奥克兰' },
-    'east-auckland': { name: '东奥克兰' },
+    'west-auckland': {
+      name: '西奥克兰',
+      localEyebrow: "本地路况",
+      localTitle: "从西区去机场怎么走",
+      local: [
+        { title: "经过 Waterview 隧道", text: "从 Henderson、Te Atatu 和 Massey 出发，大多数行程走西北高速公路和 Waterview 隧道，再沿高速公路向南到机场。" },
+        { title: "从 New Lynn 和 Titirangi 出发", text: "从 New Lynn、Avondale、Glen Eden 和 Titirangi 出发，通常直接上西南高速公路。司机会根据当天路况选择路线。" },
+        { title: "越远用时越长", text: "非高峰车程参考为 {{time}}。从 Kumeu 和 Hobsonville 出发要多留时间，工作日高峰还要更多。" },
+      ],
+      faqs: [
+        { q: "Kumeu、Hobsonville 和 West Harbour 可以上门接吗？", a: "可以。西区各处都可以上门接，从 Avondale、New Lynn 一直到 Hobsonville、West Harbour 和 Kumeu。" },
+        { q: "早上的航班，从西区应该提前多久出发？", a: "从需要到达机场的时间往前推，加上 {{time}} 的非高峰车程，再为工作日早上西北高速公路的拥堵多留一些时间。拿不准时请选更早的上车时间。" },
+        { q: "深夜可以到机场接我们吗？", a: "可以，任何时间都行。晚上 11 点至凌晨 5:59 上车需加收 10 至 20 纽币夜间附加费（视车型而定），付款前会显示在价格中。" },
+      ],
+    },
+    'south-auckland': {
+      name: '南奥克兰',
+      localEyebrow: "本地路况",
+      localTitle: "从南区去机场怎么走",
+      local: [
+        { title: "离机场最近的区域", text: "Mangere、Papatoetoe 和 Manukau 离航站楼车程很短，所以上车时间可以比其他区域晚一些。" },
+        { title: "从 Papakura、Drury 和 Pukekohe 出发", text: "这些行程沿南部高速公路北上，再转向机场。从 Pukekohe 出发请比参考车程多留时间。" },
+        { title: "路近不等于可以临时订", text: "非高峰车程为 {{time}}，但航空公司的值机时间不变，而且在线预订在上车前 24 小时截止。" },
+      ],
+      faqs: [
+        { q: "Pukekohe、Drury 和 Karaka 可以上门接吗？", a: "可以。南区各处都可以上门接，从 Mangere、Manukau 一直到 Karaka、Drury 和 Pukekohe。" },
+        { q: "去机场路程很短，还值得提前订车吗？", a: "提前预订可以在约定时间上门接您，价格在付款前就已固定，也不用安排机场停车。车辆只载您的团体。" },
+        { q: "深夜可以到机场接我们吗？", a: "可以，任何时间都行。晚上 11 点至凌晨 5:59 上车需加收 10 至 20 纽币夜间附加费（视车型而定），付款前会显示在价格中。" },
+      ],
+    },
+    'east-auckland': {
+      name: '东奥克兰',
+      localEyebrow: "本地路况",
+      localTitle: "从东区去机场怎么走",
+      local: [
+        { title: "先到高速公路", text: "从 Howick、Botany 和 Pakuranga 出发，大多数行程经 East Tamaki 上高速公路，再到机场。" },
+        { title: "从东部海湾出发", text: "从 St Heliers、Mission Bay 和 Glen Innes 出发，通常经 Ellerslie 或 Onehunga 上高速公路。司机会根据当天路况选择路线。" },
+        { title: "Beachlands 用时更长", text: "非高峰车程参考为 {{time}}。从 Beachlands 出发要多留时间，工作日高峰还要更多。" },
+      ],
+      faqs: [
+        { q: "Beachlands 和 Bucklands Beach 可以上门接吗？", a: "可以。东区各处都可以上门接，从 Mission Bay、St Heliers 一直到 Bucklands Beach、Howick 和 Beachlands。" },
+        { q: "早上的航班，从东区应该提前多久出发？", a: "从需要到达机场的时间往前推，加上 {{time}} 的非高峰车程，再为工作日早上Pakuranga 和 East Tamaki 一带的拥堵多留一些时间。拿不准时请选更早的上车时间。" },
+        { q: "落地后可以送我们回东区的家吗？", a: "可以。司机在到达区域与您会合，把您送到东区的地址。国内航班到达后免费等候 30 分钟，国际航班到达后免费等候 60 分钟。" },
+      ],
+    },
   },
   meta: {
     ...shared.meta,
